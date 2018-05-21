@@ -1,0 +1,19 @@
+Bienvenue sur SpaceRace !
+
+
+### Quel est l'objectif ? 
+
+L'objectif est simplement d’éviter les astéroïdes et d'aller le plus loin possible !
+vous disposez de pièces qui tombent du ciel pour vous aider à acheter des bonus dans la boutique !
+
+### La Boutique.. 
+
+La boutique vous permettra d'acheter des vies supplémentaires ainsi qu'un gel temporaire de la descente d’astéroïde. De plus elle vous permettra de changé la taille de votre fusée pour vous faufiler à travers les astéroïdes !  
+
+* ![](https://i.imgur.com/ZeTgMvh.png) 
+* ![](https://i.imgur.com/ur6K603.jpg)
+
+### Quelques images...
+* ![](https://i.imgur.com/Pkf0E28.png)
+* ![](https://i.imgur.com/GE9pfOO.png)
+* ![](https://i.imgur.com/4lqv1b3.png)
